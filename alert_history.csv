@@ -2756,3 +2756,4 @@ time,alert_level,kayak_decision,eta,proba,H_mostiste,H_nesmer,dH_mostiste_1h,dH_
 2027-01-01 19:00:00+01:00,NO_ALERT,NEJEĎ,-,0.0627927517303949,23.0,83.0,0.0,0.0,0.0,0,no alert state
 2027-01-02 00:40:00+01:00,NO_ALERT,NEJEĎ,-,0.0627927517303949,23.0,83.0,0.0,0.0,0.0,0,no alert state
 2027-01-02 06:20:00+01:00,NO_ALERT,NEJEĎ,-,0.0627927517303949,23.0,82.0,0.0,0.0,0.0,0,no alert state
+2027-01-02 13:20:00+01:00,NO_ALERT,NEJEĎ,-,0.0627927517303949,23.0,82.0,0.0,0.0,0.0,0,no alert state
